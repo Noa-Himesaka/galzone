@@ -1,0 +1,59 @@
+/* PingFang 字体族：全部本地加载，保证中文渲染一致 */
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang Regular_0.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang Light_0.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang ExtraLight_0.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang Medium_0.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang Bold_0.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'PingFang';
+  src: url('/fonts/PingFang Heavy_0.ttf') format('truetype');
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 作品名称专用：直接以 PingFang Heavy_0 作为独立字族，避免权重回退 */
+@font-face {
+  font-family: 'PingFang Heavy';
+  src: url('/fonts/PingFang Heavy_0.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+/* 作品名称的三个组成部分（会社 / 日文名 / 中文名）统一使用 PingFang Heavy_0 */
+.font-title-heavy {
+  font-family: 'PingFang Heavy', 'PingFang', 'Microsoft YaHei', sans-serif;
+  font-weight: 900;
+  font-synthesis: none;
+}
